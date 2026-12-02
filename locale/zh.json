@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "会话迁移",
+    "description": "把会话挪到另一个工作区；顺便给你一个「当前项目」切换器。"
+  },
+  "menu": {
+    "move": "移动到其他工作区",
+    "moveShort": "移动会话"
+  },
+  "dialog": {
+    "title": "移动到其他工作区",
+    "subtitle": "只改归属，不动会话内容。",
+    "target": "目标工作区",
+    "noTargets": "没有其他可搬的工作区。",
+    "current": "当前",
+    "move": "移动",
+    "cancel": "取消",
+    "close": "关闭",
+    "liveTitle": "这个会话还在运行",
+    "liveBody": "宿主还握着它，落盘路径已经固定。这次只登记待办，等你完全退出 DSH 后由宿主启动时补做。",
+    "live": "排队，稍后重启补做",
+    "staged": "已排队，重启后自动完成。",
+    "done": "已移动。",
+    "failed": "没有搬成。",
+    "rollback": "回滚",
+    "rolledBack": "已回滚。",
+    "needsManual": "文件已经被动过，需要人工确认。",
+    "blocked": "搬运前检查没过。",
+    "confirmMove": "确认移动"
+  },
+  "projects": {
+    "switch": "切换项目",
+    "current": "当前项目",
+    "newSession": "在此项目新建会话",
+    "recent": "最近使用",
+    "empty": "还没有项目。",
+    "addTitle": "新建项目",
+    "addBody": "项目就是一个真实目录。DSH 会在里面存会话。",
+    "name": "名称",
+    "path": "目录",
+    "create": "创建",
+    "rename": "重命名",
+    "delete": "删除",
+    "deleteTitle": "删除这个项目？",
+    "deleteBody": "只删注册，目录和会话都保留，会话会回到「未分组」。",
+    "deleteConfirm": "删除注册",
+    "semiTitle": "只切换，不过滤",
+    "semiBody": "DSH 没有「只显示当前项目」的开关。切换后我会把侧栏定位到该项目，但仍然显示全部项目。"
+  },
+  "health": {
+    "title": "会话迁移体检",
+    "ok": "一切正常",
+    "warn": "有需要你看一眼的地方",
+    "blocked": "现在不能搬"
+  }
+}

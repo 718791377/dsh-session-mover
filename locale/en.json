@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "title": "Session mover",
+    "description": "Move a session to another workspace — plus a current-project switcher."
+  },
+  "menu": {
+    "move": "Move to another workspace",
+    "moveShort": "Move session"
+  },
+  "dialog": {
+    "title": "Move to another workspace",
+    "subtitle": "Ownership only. Session content is not rewritten.",
+    "target": "Target workspace",
+    "noTargets": "No other workspace to move to.",
+    "current": "current",
+    "move": "Move",
+    "cancel": "Cancel",
+    "close": "Close",
+    "liveTitle": "This session is still running",
+    "liveBody": "The host still holds it and its write path is already pinned. This run is only queued; the host finishes it on next start after DSH is fully quit.",
+    "live": "Queue it for next start",
+    "staged": "Queued. It completes on next start.",
+    "done": "Moved.",
+    "failed": "Not moved.",
+    "rollback": "Roll back",
+    "rolledBack": "Rolled back.",
+    "needsManual": "Files changed underneath — needs a human look.",
+    "blocked": "Preflight did not pass.",
+    "confirmMove": "Confirm move"
+  },
+  "projects": {
+    "switch": "Switch project",
+    "current": "Current project",
+    "newSession": "New session here",
+    "recent": "Recent",
+    "empty": "No projects yet.",
+    "addTitle": "New project",
+    "addBody": "A project is a real directory. DSH stores sessions inside it.",
+    "name": "Name",
+    "path": "Path",
+    "create": "Create",
+    "rename": "Rename",
+    "delete": "Delete",
+    "deleteTitle": "Delete this project?",
+    "deleteBody": "Registration only. The directory and its sessions stay; sessions fall back to Ungrouped.",
+    "deleteConfirm": "Delete registration",
+    "semiTitle": "Switch, not filter",
+    "semiBody": "DSH has no \"show only this project\" switch. Switching scrolls the sidebar to that project and expands it, but everything stays visible."
+  },
+  "health": {
+    "title": "Session mover health",
+    "ok": "All clear",
+    "warn": "Something needs a look",
+    "blocked": "Cannot move right now"
+  }
+}
